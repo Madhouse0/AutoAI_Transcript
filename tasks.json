@@ -1,0 +1,30 @@
+{
+  "John": [
+    {
+      "task": "Finish the quarterly report by Friday and send it to the team for review.",
+      "assigned_by": null
+    }
+  ],
+  "Laura": [
+    {
+      "task": "Set it up for Wednesday morning.",
+      "assigned_by": null
+    }
+  ],
+  "Mike": [
+    {
+      "task": "Update the homepage and product pages by Thursday.",
+      "assigned_by": null
+    }
+  ],
+  "Sarah": [
+    {
+      "task": "Update the presentation slides for the client meeting",
+      "assigned_by": "Alice"
+    },
+    {
+      "task": "Prepare the slides by tomorrow afternoon.",
+      "assigned_by": null
+    }
+  ]
+}
